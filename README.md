@@ -1,12 +1,14 @@
 # Amir Hossein Falizi
 
-Python and AI developer, with a background in ASP.NET and C# full-stack web development.
+Senior Developer at **Anah AI**. Python and AI developer, with a background in ASP.NET and C# full-stack web development, Linux, and server-side work.
 
 ## Background
 
+- **Anah AI** — Senior Developer.
 - **Python & AI development** — my current focus.
 - **ASP.NET / C# full-stack** — server-side web apps built with ASP.NET and C#, plus classic ASP.
 - **Frontend** — AJAX, jQuery, and JavaScript from years of full-stack work.
+- **Linux & servers** — some Linux and server-side work.
 
 ## Selected Projects on GitHub
 
