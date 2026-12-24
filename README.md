@@ -1,15 +1,17 @@
 # Amir Hossein Falizi
 
-Full-stack TypeScript developer building task-management tools and browser and desktop games.
+Python and AI developer, with a background in ASP.NET and C# full-stack web development.
 
-## What I Build
+## Background
 
-- **[IRAJ Task Manager](https://github.com/Amh-Falizi/IRAJ-Task-Manager)** — a full-stack task management, roadmap planning, and progress-tracking app for software teams, with Kanban boards, D3.js timeline (Gantt) charts, task-dependency graphs, Git branch automation, and role-based permissions.
+- **Python & AI development** — my current focus.
+- **ASP.NET / C# full-stack** — server-side web apps built with ASP.NET and C#, plus classic ASP.
+- **Frontend** — AJAX, jQuery, and JavaScript from years of full-stack work.
+
+## Selected Projects on GitHub
+
+- **[IRAJ Task Manager](https://github.com/Amh-Falizi/IRAJ-Task-Manager)** — a full-stack task management, roadmap planning, and progress-tracking app for software teams, with Kanban boards, timeline charts, task-dependency graphs, Git branch automation, and role-based permissions.
 - **[Ember Crypt](https://github.com/Amh-Falizi/Ember-Crypt)** — a retro 16-bit pixel-art, top-down action roguelike set in a torch-lit dungeon, with daily seeded runs, local couch co-op, and an offline single-file build.
-
-## Tech I Work With
-
-`TypeScript` · `React` · `Vite` · `Tailwind CSS` · `Node.js` / `Express` · `SQLite` / `PostgreSQL` · `D3.js` · `Electron`
 
 ## Elsewhere
 
