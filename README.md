@@ -10,12 +10,12 @@ Python & AI development · ASP.NET/C# full-stack · Linux & server-side
 
 ---
 
-I build AI and Python applications as a Senior Developer at Anah AI. My background is full-stack web development with ASP.NET and C# — from classic ASP and AJAX/jQuery through to modern HTML, CSS, Bootstrap, and JavaScript — together with Linux and server-side work.
+I build AI and Python applications as a Senior Developer at Anah AI. My background is full-stack web development with ASP.NET and C# — from classic ASP and AJAX/jQuery through to modern HTML, CSS, and JavaScript — together with Linux and server-side work.
 
 ## Expertise
 
 - **AI & Python** — current focus at Anah AI
-- **Full-stack web** — ASP.NET, C#, HTML, CSS, Bootstrap, JavaScript, AJAX, jQuery
+- **Full-stack web** — ASP.NET, C#, HTML, CSS, JavaScript, AJAX, jQuery
 - **Platform** — Linux and server-side development
 
 ## Selected Work
