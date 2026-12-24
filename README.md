@@ -1,21 +1,65 @@
+<div align="center">
+
 # Amir Hossein Falizi
 
-Senior Developer at **Anah AI**. Python and AI developer, with a background in ASP.NET and C# full-stack web development, Linux, and server-side work.
+### Senior Developer at [Anah AI](https://github.com/Anahai-dev)
 
-## Background
+**Python & AI Developer · ASP.NET/C# Full-Stack · Linux & Server-Side**
 
-- **Anah AI** — Senior Developer.
-- **Python & AI development** — my current focus.
-- **ASP.NET / C# full-stack** — server-side web apps built with ASP.NET and C#, plus classic ASP.
-- **Frontend** — AJAX, jQuery, and JavaScript from years of full-stack work.
-- **Linux & servers** — some Linux and server-side work.
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/AI-8B5CF6?style=for-the-badge" alt="Artificial Intelligence" />
+  <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+</p>
 
-## Selected Projects on GitHub
+</div>
 
-- **[IRAJ Task Manager](https://github.com/Amh-Falizi/IRAJ-Task-Manager)** — a full-stack task management, roadmap planning, and progress-tracking app for software teams, with Kanban boards, timeline charts, task-dependency graphs, Git branch automation, and role-based permissions.
-- **[Ember Crypt](https://github.com/Amh-Falizi/Ember-Crypt)** — a retro 16-bit pixel-art, top-down action roguelike set in a torch-lit dungeon, with daily seeded runs, local couch co-op, and an offline single-file build.
-- **BitBuddy** *(private project)* — terminal pet builder: design a pixel or ASCII buddy and bring it to PowerShell, Bash, or Zsh.
+---
 
-## Elsewhere
+## About
 
-Feedback and contributions are welcome through issues and pull requests on my projects.
+Senior Developer at **Anah AI**, focused on Python and AI development. Background in ASP.NET and C# full-stack web development — including classic ASP, AJAX, and jQuery — plus Linux and server-side work.
+
+## Skills
+
+| Area | Experience |
+| --- | --- |
+| **AI & Python** | Python, AI development |
+| **Backend** | ASP.NET, C#, classic ASP, server-side applications |
+| **Frontend** | AJAX, jQuery, JavaScript |
+| **Systems** | Linux, server-side work |
+
+## Featured Projects
+
+### [IRAJ Task Manager](https://github.com/Amh-Falizi/IRAJ-Task-Manager)
+
+Full-stack task management, roadmap planning, and progress tracking for software teams — Kanban boards, timeline (Gantt) charts, task-dependency graphs, Git branch automation, and role-based permissions.
+
+`TypeScript` `React` `Vite` `Tailwind CSS` `Node.js` `SQLite / PostgreSQL`
+
+### [Ember Crypt](https://github.com/Amh-Falizi/Ember-Crypt)
+
+A retro 16-bit pixel-art, top-down action roguelike set in a torch-lit dungeon — daily seeded runs, local couch co-op, and an offline single-file build.
+
+`TypeScript` `React` `Vite` `Electron` `Canvas`
+
+### BitBuddy <sub>(Private Project)</sub>
+
+Terminal pet builder: design a pixel or ASCII buddy and bring it to your terminal.
+
+`PowerShell` `Bash` `Zsh`
+
+## Currently
+
+- Senior Developer at Anah AI
+- Focused on Python and AI development
+- Building BitBuddy, a terminal pet for PowerShell, Bash, and Zsh
+
+---
+
+<p align="center">
+  <i>Feedback and contributions are welcome through issues and pull requests on my projects.</i>
+</p>
