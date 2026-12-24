@@ -46,7 +46,7 @@ A retro 16-bit pixel-art, top-down action roguelike set in a torch-lit dungeon â
 
 `TypeScript` `React` `Vite` `Electron` `Canvas`
 
-### BitBuddy <sub>(Private Project)</sub>
+### [BitBuddy](https://github.com/Amh-Falizi/BitBuddy)
 
 Terminal pet builder: design a pixel or ASCII buddy and bring it to your terminal.
 
