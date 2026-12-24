@@ -14,6 +14,7 @@ Senior Developer at **Anah AI**. Python and AI developer, with a background in A
 
 - **[IRAJ Task Manager](https://github.com/Amh-Falizi/IRAJ-Task-Manager)** — a full-stack task management, roadmap planning, and progress-tracking app for software teams, with Kanban boards, timeline charts, task-dependency graphs, Git branch automation, and role-based permissions.
 - **[Ember Crypt](https://github.com/Amh-Falizi/Ember-Crypt)** — a retro 16-bit pixel-art, top-down action roguelike set in a torch-lit dungeon, with daily seeded runs, local couch co-op, and an offline single-file build.
+- **BitBuddy** *(private project)* — terminal pet builder: design a pixel or ASCII buddy and bring it to PowerShell, Bash, or Zsh.
 
 ## Elsewhere
 
