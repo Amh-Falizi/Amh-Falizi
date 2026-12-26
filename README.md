@@ -17,6 +17,8 @@ Python & AI development · Full-stack web · Linux & server-side
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
+[LinkedIn](https://www.linkedin.com/in/amir-hossein-falizi-82a862387) · [Siavash](https://siavashai.com)
+
 </div>
 
 ---
