@@ -21,28 +21,32 @@ Python & AI development · Full-stack web · Linux & server-side
 
 ---
 
-I build AI and Python applications at Anah AI. I come from full-stack web development with ASP.NET and C#, and I'm comfortable on the Linux servers the software runs on. My public projects are mostly TypeScript and JavaScript: a team task manager, a dungeon game, and a pet for your terminal.
+I build AI and Python applications at Anah AI, where I was a senior developer on Siavash, an AI legal assistant for lawyers. My background is in full-stack web development with ASP.NET and C#, along with Linux and server-side work.
 
-## Projects
+## Featured Work
+
+### [Siavash](https://siavashai.com)
+
+**Senior Developer · Anah AI**
+
+A Persian-language AI legal assistant that helps lawyers find relevant statutes, regulations, unified judicial precedents and advisory opinions, with answers that cite their sources.
+
+## Other Projects
 
 ### [IRAJ Task Manager](https://github.com/Amh-Falizi/IRAJ-Task-Manager)
 
-A task manager for software teams: plan on a Kanban board, see the schedule as a timeline and the blockers as a dependency graph, and create GitHub or GitLab branches straight from a task. Includes role-based permissions, a documentation wiki, and backup tools.
+Task management for software teams, with Kanban boards, timelines, dependency graphs, GitHub and GitLab branch creation, and role-based permissions.
 
 *TypeScript · React · Node.js · Express · SQLite / PostgreSQL · Docker*
 
-### [Ember Crypt](https://github.com/Amh-Falizi/Ember-Crypt)
-
-<a href="https://github.com/Amh-Falizi/Ember-Crypt"><img src="assets/ember-crypt.png" width="480" alt="Ember Crypt title screen: a torch-lit pixel-art dungeon with slimes, crates and a Start Game button" /></a>
-
-A 16-bit-style action roguelike running on a custom canvas engine. It has daily seeded runs, local couch co-op, and keyboard, gamepad and touch controls, and it can be played offline from a single HTML file.
-
-*TypeScript · React · Canvas · Electron*
-
 ### [BitBuddy](https://github.com/Amh-Falizi/BitBuddy)
 
-<a href="https://github.com/Amh-Falizi/BitBuddy"><img src="assets/bitbuddy.png" width="480" alt="A pixel-art cat, dragon and robot, each shown evolving through its stages" /></a>
-
-Design a pixel or ASCII pet in the browser, then export it to your terminal, where it reacts to your commands, commits and test runs. It has no dependencies: the export is a plain shell script. **[Try it live](https://amh-falizi.github.io/BitBuddy/)**
+A browser-based editor that generates dependency-free, animated terminal companions as plain shell scripts for PowerShell, Bash and Zsh. [Live demo](https://amh-falizi.github.io/BitBuddy/)
 
 *JavaScript · HTML · CSS · PowerShell · Bash · Zsh*
+
+### [Ember Crypt](https://github.com/Amh-Falizi/Ember-Crypt)
+
+An action roguelike built on a custom canvas engine, with seeded daily runs, local co-op, and offline and Windows desktop builds.
+
+*TypeScript · React · Canvas · Electron*
