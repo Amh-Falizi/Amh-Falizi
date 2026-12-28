@@ -1,6 +1,6 @@
 <div align="center">
 
-# Amir Hossein Falizi
+# Amir Falizi
 
 **Senior Developer at [Anah AI](https://github.com/Anahai-dev)**
 
@@ -52,6 +52,6 @@ A browser-based editor that generates dependency-free, animated terminal compani
 
 ### [Ember Crypt](https://github.com/Amh-Falizi/Ember-Crypt)
 
-An action roguelike built on a custom canvas engine, with seeded daily runs, local co-op, and offline and Windows desktop builds.
+An action roguelike built on a custom canvas engine, with seeded daily runs, local co-op, and offline and Windows desktop builds. [Live demo](https://amh-falizi.github.io/Ember-Crypt/)
 
 *TypeScript · React · Canvas · Electron*
