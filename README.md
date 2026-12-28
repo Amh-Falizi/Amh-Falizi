@@ -23,15 +23,18 @@ Python & AI development · Full-stack web · Linux & server-side
 
 ---
 
-I build AI and Python applications at Anah AI, where I was a senior developer on Siavash, an AI legal assistant for lawyers. My background is in full-stack web development with ASP.NET and C#, along with Linux and server-side work.
+I build AI and Python applications, with a background in full-stack web development with ASP.NET and C#, plus Linux and server-side work.
 
-## Featured Work
+## Experience
 
-### [Siavash](https://siavashai.com)
+### Anah AI · Senior Developer
 
-**Senior Developer · Anah AI**
+I build core parts of the Python backend for [Siavash](https://siavashai.com), a Persian-language AI legal assistant that answers lawyers' questions and cites its sources.
 
-A Persian-language AI legal assistant that helps lawyers find relevant statutes, regulations, unified judicial precedents and advisory opinions, with answers that cite their sources.
+- **Accounts:** SMS login, session and token management, and user verification
+- **Billing:** subscriptions, usage credits, plan upgrades and automatic renewal
+- **AI features:** case summarization, speech-to-text, text-to-speech and OCR
+- **Data integrity:** audit trail and version history for legal documents
 
 ## Other Projects
 
