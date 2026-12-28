@@ -36,7 +36,7 @@ I build core parts of the Python backend for [Siavash](https://siavashai.com), a
 - **AI features:** case summarization, speech-to-text, text-to-speech and OCR
 - **Data integrity:** audit trail and version history for legal documents
 
-## Other Projects
+## Personal Projects
 
 ### [IRAJ Task Manager](https://github.com/Amh-Falizi/IRAJ-Task-Manager)
 
