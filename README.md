@@ -23,8 +23,6 @@ Python & AI development · Full-stack web · Linux & server-side
 
 ---
 
-I build AI and Python applications, with a background in full-stack web development with ASP.NET and C#, plus Linux and server-side work.
-
 ## Experience
 
 ### Anah AI · Senior Developer
